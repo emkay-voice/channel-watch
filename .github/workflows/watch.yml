@@ -1,0 +1,45 @@
+# Every night: does each channel still send? See README.md.
+name: Watch
+
+on:
+  schedule:
+    - cron: "40 3 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["watch.py", "tests/**", ".github/workflows/**"]
+  pull_request:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency: watch
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Tests
+        run: |
+          pip install -q pytest
+          pytest -q tests
+      - name: Ask every channel
+        if: github.event_name != 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        # only the nightly run counts nights
+        run: |
+          python watch.py ${{ github.event_name == 'schedule' && '--issues' || '' }}
+          cat REPORT.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Keep what was seen
+        if: github.event_name == 'schedule'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state.json REPORT.md
+          git diff --cached --quiet || { git commit -m "What was seen tonight"; git push; }
