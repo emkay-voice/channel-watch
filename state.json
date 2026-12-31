@@ -63,8 +63,8 @@
   "name": "DR1",
   "url": "https://drlivedr1hls.akamaized.net/hls/live/2113625/drlivedr1/master.m3u8",
   "site": "https://www.dr.dk/drtv/kanal/dr1_20875",
-  "now": "ok",
-  "saw": "1080p",
+  "now": "blocked",
+  "saw": "HTTP 403",
   "nights": 0,
   "iptv": "DR1.dk",
   "listed": true,
@@ -1651,11 +1651,11 @@
   "site": "https://www.abc.net.au/listen/live/sport",
   "now": "away",
   "saw": "its picture: HTTP 403",
-  "nights": 2,
+  "nights": 3,
   "iptv": null,
   "listed": false,
   "others": [],
-  "issue": null
+  "issue": 1
  },
  "radio/abc/kids": {
   "name": "ABC Kids listen",

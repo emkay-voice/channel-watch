@@ -1,10 +1,11 @@
-# Channels and stations, 2026-12-30
+# Channels and stations, 2026-12-31
 
 ✅ sends · 🌍 can't be asked from here · ❌ away
 
 | | Channel | Source | Saw | iptv-org |
 |---|---|---|---|---|
-| ❌ | ABC Sport | radio/abc | its picture: HTTP 403, 2 nights |  |
+| ❌ | ABC Sport | radio/abc | its picture: HTTP 403, 3 nights |  |
+| 🌍 | DR1 | tv/dr | HTTP 403 | same address |
 | 🌍 | DR2 | tv/dr | HTTP 403 | same address |
 | 🌍 | DR Ramasjang | tv/dr | HTTP 403 |  |
 | ✅ | ABC Radio Adelaide | radio/abc | a stream |  |
@@ -123,7 +124,6 @@
 | ✅ | Kosmopol | tv/dk-regions | 1080p |  |
 | ✅ | TV2 Østjylland | tv/dk-regions | 1080p |  |
 | ✅ | tvSyd | tv/dk-regions | 1080p |  |
-| ✅ | DR1 | tv/dr | 1080p | same address |
 | ✅ | Canal Educação | tv/ebc | 720p | same address |
 | ✅ | Canal Gov | tv/ebc | 720p | same address |
 | ✅ | TV Brasil | tv/ebc | 720p | same address |
