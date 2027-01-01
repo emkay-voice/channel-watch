@@ -1,10 +1,10 @@
-# Channels and stations, 2026-12-31
+# Channels and stations, 2027-01-01
 
 ✅ sends · 🌍 can't be asked from here · ❌ away
 
 | | Channel | Source | Saw | iptv-org |
 |---|---|---|---|---|
-| ❌ | ABC Sport | radio/abc | its picture: HTTP 403, 3 nights |  |
+| ❌ | ABC Sport | radio/abc | its picture: HTTP 403, 4 nights |  |
 | 🌍 | DR1 | tv/dr | HTTP 403 | same address |
 | 🌍 | DR2 | tv/dr | HTTP 403 | same address |
 | 🌍 | DR Ramasjang | tv/dr | HTTP 403 |  |
