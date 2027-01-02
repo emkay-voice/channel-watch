@@ -1,10 +1,12 @@
-# Channels and stations, 2027-01-01
+# Channels and stations, 2027-01-02
 
 ✅ sends · 🌍 can't be asked from here · ❌ away
 
 | | Channel | Source | Saw | iptv-org |
 |---|---|---|---|---|
-| ❌ | ABC Sport | radio/abc | its picture: HTTP 403, 4 nights |  |
+| ❌ | ABC Sport | radio/abc | its picture: HTTP 403, 5 nights |  |
+| ❌ | Dáil Éireann | tv/parliaments | the list is empty, 1 nights | same address |
+| ❌ | Tweede Kamer | tv/parliaments | the list is empty, 1 nights | same address |
 | 🌍 | DR1 | tv/dr | HTTP 403 | same address |
 | 🌍 | DR2 | tv/dr | HTTP 403 | same address |
 | 🌍 | DR Ramasjang | tv/dr | HTTP 403 |  |
@@ -133,7 +135,6 @@
 | ✅ | Canal del Congreso 2 | tv/parliaments | a stream |  |
 | ✅ | Canal del Congreso 3 | tv/parliaments | a stream |  |
 | ✅ | Canal Parlamento | tv/parliaments | 360p | same address |
-| ✅ | Dáil Éireann | tv/parliaments | 720p | same address |
 | ✅ | Folketinget | tv/parliaments | 1084p | same address |
 | ✅ | Parliament TV | tv/parliaments | 1080p | same address |
 | ✅ | Oireachtas TV | tv/parliaments | 720p | same address |
@@ -142,7 +143,6 @@
 | ✅ | TV Senado | tv/parliaments | 720p | same address |
 | ✅ | Senato TV | tv/parliaments | a stream | same address |
 | ✅ | TV Legislativa | tv/parliaments | a stream | same address |
-| ✅ | Tweede Kamer | tv/parliaments | 1080p | same address |
 | ✅ | Tweede Kamer Actualiteiten | tv/parliaments | 1080p | same address |
 | ✅ | EU TV | tv/public | 1080p | same address |
 | ✅ | EU TV 2 | tv/public | 1080p | same address |
